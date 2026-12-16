@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桜丘高校硬式野球部</title>
+<meta name="description" content="ラプソードとiPadを活用し、データをもとに自分で考える。桜丘高等学校 硬式野球部のサイトです。">
+<meta property="og:title" content="桜丘高校硬式野球部">
+<meta property="og:description" content="ラプソードとiPadを活用し、データをもとに自分で考える。桜丘高等学校 硬式野球部のサイトです。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23fff' stroke='%2312141d'/%3E%3Cpath d='M8 4q7 12 0 24M24 4q-7 12 0 24' fill='none' stroke='%23d31c5b' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&display=swap">
+<style>
+/* 色はここだけ変えれば全体に反映されます */
+:root{color-scheme:light;--ink:#12141d;--sub:#5b6070;--line:#d5d8df;--bg:#fff;--slot:#e9ebef;--key:#d31c5b;--blue:#2b5fe3;--teal:#0b8f9c}
+html{scroll-padding-top:64px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.9 "IBM Plex Sans JP","Hiragino Sans",sans-serif;overflow-x:clip;line-break:strict;font-feature-settings:"palt"}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:500;letter-spacing:.01em}a{color:inherit}.br{display:inline-block}
+a:focus-visible{outline:2px solid var(--key);outline-offset:4px}
+.wrap{max-width:1280px;margin:auto;padding-inline:clamp(20px,4.5vw,64px)}
+h2{font-size:clamp(29px,4vw,54px);line-height:1.4}
+.slot{background:var(--slot) center/cover;color:var(--sub);display:grid;place-items:center;text-align:center;font-size:14px;line-height:1.6;padding:16px;width:100%}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-height:559px) and (min-aspect-ratio:1/1){.stage .step h1,.stage .step h2{font-size:clamp(22px,7.4vh,34px)!important}.stage .step p{margin-top:10px!important;font-size:14px;line-height:1.65}.stage .step{top:56%!important}}
+</style>
+</head>
+<body id="top">
+
+<style>
+header{position:fixed;z-index:9;inset:0 0 auto;background:#fff}
+header .wrap{display:flex;align-items:center;gap:28px;height:64px;font-size:15px}
+header a{text-decoration:none;line-height:44px}header nav a:hover,header nav a[aria-current]{color:var(--key)}header .name{font-weight:600;margin-right:auto;font-size:16px;white-space:nowrap}
+header nav{display:flex;gap:24px;white-space:nowrap}
+header button{font:500 15px/44px "IBM Plex Sans JP",sans-serif;padding:0 18px;border:0;white-space:nowrap;cursor:pointer}
+header button{display:none;background:#fff;color:var(--ink);padding:0 0 0 2px}header button:focus-visible{outline:2px solid var(--key);outline-offset:2px}
+@media(max-width:1000px){header .wrap{gap:14px}header button{display:block}header nav{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:6px clamp(20px,4.5vw,64px) 22px;max-height:calc(100vh - 64px);overflow:auto;box-shadow:0 24px 40px #12141d2e}
+header.open nav{display:flex}header nav a{font-size:18px;font-weight:500;line-height:56px;border-bottom:1px solid var(--line)}}
+@media(max-width:360px){header .wrap{gap:10px;padding-inline:14px}header .name{font-size:13px}header button{font-size:14px}}
+</style>
+<header><div class="wrap"><a class="name" href="#top">桜丘高校硬式野球部</a><nav id="nav" aria-label="メニュー"><a href="#top">TOP</a><a href="#winter">120の理由</a><a href="#practice">練習</a><a href="#numbers">活動</a><a href="#news">活動記録</a><a href="#insta">Instagram</a><a href="#students">受験生へ</a><a href="#visit">見学</a></nav><button type="button" id="menu" aria-expanded="false" aria-controls="nav">メニュー</button></div></header>
+
+<style>
+#story{height:640vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.step{position:absolute;z-index:2;left:max(clamp(20px,4.5vw,64px),calc(50vw - 640px + clamp(20px,4.5vw,64px)));top:50%;transform:translateY(-50%);width:min(35vw,460px);opacity:0;pointer-events:none}
+.step:first-child{opacity:1}
+.step h1{font-size:clamp(36px,4.9vw,70px);line-height:1.3}
+.step h2{font-size:clamp(27px,3.1vw,44px);line-height:1.42}
+.step p{margin-top:22px;color:var(--sub);max-width:25em}
+.hint{position:absolute;z-index:2;right:clamp(20px,4.5vw,64px);bottom:22px;font-size:13px;color:var(--sub)}
+@media(max-width:820px) and (min-height:560px),(max-aspect-ratio:1/1){#story{height:520vh}.step{width:auto;right:20px;top:auto;bottom:62px;transform:none}.step p{margin-top:12px;font-size:15px;line-height:1.75}.hint{left:20px;right:auto}}
+</style>
+<section id="story"><div class="stage">
+<canvas role="img" aria-label="点で描かれた野球ボールが、スクロールに合わせて投球軌道、変化量、配球、打球方向のグラフに変わる図"></canvas>
+<div class="step"><h1><span class="br">感覚を、</span><br><span class="br">データで</span><span class="br">確かめる。</span></h1><p>一球を測り、読み解き、次の一球を自分で決める。桜丘が取り組む、これまでとは違う高校野球。</p></div>
+<div class="step"><h2><span class="br">一球の軌道を、</span><br><span class="br">記録に残す。</span></h2><p>ラプソードで、球速・回転数・変化量を計測。投げた感覚と実際の軌道を、その場で見比べる。</p></div>
+<div class="step"><h2><span class="br">自分の球を、</span><br><span class="br">正しく知る。</span></h2><p>球がどれだけ曲がり、どれだけ沈んだか。分布で見ると、得意な球も、次に磨く球も見えてくる。</p></div>
+<div class="step"><h2><span class="br">試合中に、</span><br><span class="br">答え合わせをする。</span></h2><p>マネージャーがiPadに記録すると、カウント別のストライク率やスイング率を自動で計算。狙いどおりに戦えているかを、試合の中で確かめる。</p></div>
+<div class="step"><h2><span class="br">結果を、</span><br><span class="br">次の練習に変える。</span></h2><p>データは鮮度が大切。記憶が薄れる前に振り返り、課題を見つけ、明日の練習を自分で組み立てる。</p></div>
+<div class="hint">図の数値は表示例です</div>
+</div></section>
+
+<style>
+#winter{height:400vh;position:relative;background:var(--ink);color:#fff}
+#winter .step p{color:#c6cad6}#winter .step h2{font-size:clamp(29px,3.5vw,50px)}#winter .hint{color:#a9afbf}
+@media(max-width:820px){#winter{height:360vh}}
+</style>
+<section id="winter"><div class="stage">
+<canvas role="img" aria-label="散らばっていた点が、積み上がる棒の形に並び、最後に120という数字になる図"></canvas>
+<div class="step"><h2><span class="br">試合のない冬。</span><br><span class="br">何を目指して振るか。</span></h2><p>毎日バットを振る。けれど、なんとなく振った1本は、どこへ向かっているのかわからないまま散らばっていく。</p></div>
+<div class="step"><h2><span class="br">だからこそ、</span><br><span class="br">根拠のある練習を。</span></h2><p>何を、どこまで、なぜ伸ばすのか。エビデンスに基づいて目標を決めると、今日の1本が、昨日の1本の上に積み上がる。</p></div>
+<div class="step"><h2><span class="br">たとえば、</span><br><span class="br">この数字。</span></h2><p>桜丘がこの冬に目指す、スイングスピード120km/h。なぜ110でも130でもなく、120なのか。その根拠を、一緒に紐解いてみよう。</p></div>
+<div class="hint">点の一つが、1本のスイング</div>
+</div></section>
+
+<style>
+#why120{background:#f2f3f6;padding:130px 0;margin-top:0}
+#why120 .top{display:grid;grid-template-columns:7fr 5fr;gap:28px 72px;align-items:end}
+#why120 .top p,#why120 .find p,#why120 details{color:var(--sub)}
+#why120 button{font:500 16px/1.4 inherit;font-family:inherit;min-height:48px;padding:0 20px;border:1px solid #b9bdc9;background:#fff;color:var(--ink);cursor:pointer}
+#why120 button:hover{border-color:var(--ink)}#why120 button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#why120 button:focus-visible,#why120 input:focus-visible,#why120 summary:focus-visible{outline:2px solid var(--key);outline-offset:3px}
+#why120 .ask{margin-top:56px;padding:32px 0 28px;border-top:1px solid #c9cdd6}
+#why120 h3{font-size:clamp(19px,1.9vw,25px);line-height:1.6}
+#why120 .ops{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#why120 .say{margin-top:16px;min-height:1.9em;font-weight:500}
+#why120 .lab{display:grid;grid-template-columns:7fr 5fr;gap:20px 56px;background:#fff;padding:clamp(18px,3vw,40px)}
+#why120 canvas{display:block;width:100%}#field{height:clamp(300px,40vw,520px)}#curve{height:210px}
+#why120 .read{display:flex;justify-content:space-between;align-items:end;gap:12px}
+#why120 .read b{display:block;font-weight:500;font-size:clamp(46px,5.4vw,74px);line-height:1.05;font-variant-numeric:tabular-nums}#why120 .read small{font-size:15px;font-weight:400;margin-left:4px}
+#why120 .read span{font-size:14px;color:var(--sub);white-space:nowrap}@media(max-width:360px),(min-width:821px) and (max-width:1000px){#why120 .read b{font-size:40px}#why120 .read small{font-size:13px}}#why120 .read .h b{color:var(--key)}
+#why120 input{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:14px 0 0;background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;cursor:grab;touch-action:pan-y}
+#why120 input::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--key);border:0}
+#why120 input::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--key);border:0}
+#why120 .jump{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 26px}#why120 .jump button{padding:0}
+#why120 .key{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:var(--sub)}#why120 .key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+#why120 .open{margin-top:28px}#why120 .open button{background:var(--key);border-color:var(--key);color:#fff;padding:0 28px}
+#why120 .find{display:grid;grid-template-columns:1fr 1fr 1fr;gap:36px 48px;margin-top:56px}#why120 .find[hidden],#why120 .open[hidden]{display:none}
+#why120 .find h3{margin-bottom:10px}#why120 .end{grid-column:1/-1;border-top:1px solid #c9cdd6;padding-top:36px}#why120 .end h3{font-size:clamp(25px,3.2vw,44px);line-height:1.45}
+#why120 details{margin-top:44px;font-size:14px}#why120 summary{cursor:pointer;min-height:44px;line-height:44px;color:var(--ink)}#why120 li{margin:4px 0}
+@media(max-width:820px){#why120{padding:84px 0}#why120 .top,#why120 .lab,#why120 .find{grid-template-columns:1fr}#field{height:84vw}#why120 .lab{margin-inline:-8px}}
+</style>
+<section id="why120"><div class="wrap">
+<div class="top"><h2><span class="br">冬の目標は、</span><br><span class="br">なぜ120km/hなのか。</span></h2><p>スイングスピード120km/h。言われたから目指すのではなく、根拠に納得してから目指す。答えを読む前に、スライダーを動かして確かめてみよう。</p></div>
+<div class="ask"><h3>まず予想。芯で捉えた打球のうち、ヒットになる数は、スイングスピード105km/hと120km/hでどれくらい違う？</h3>
+<div class="ops"><button type="button" data-g="1" aria-pressed="false">ほとんど同じ</button><button type="button" data-g="2" aria-pressed="false">約1.5倍</button><button type="button" data-g="3" aria-pressed="false">2倍以上</button></div><p class="say" aria-live="polite">予想を選んだら、下の実験で確かめよう。</p></div>
+<div class="lab">
+<div><canvas id="field" role="img" aria-label="芯で捉えた400本の打球の落下点。ヒットと、野手が捕れる打球を色分けした図"></canvas><div class="key"><span><i style="background:var(--key)"></i>ヒット</span><span><i style="background:#a3a8b5"></i>野手が追いつく</span><span><i style="border:2px solid var(--ink)"></i>野手の定位置</span></div></div>
+<div><div class="read"><div><span>スイングスピード</span><b><output id="vv">110</output><small>km/h</small></b></div><div class="h"><span>芯で捉えた100本中</span><b><output id="hh">0</output><small>本がヒット</small></b></div></div>
+<input id="swing" type="range" min="95" max="140" step="1" value="110" aria-label="スイングスピード（km/h）">
+<div class="jump"><button type="button" data-v="105">105</button><button type="button" data-v="115">115</button><button type="button" data-v="120">120</button><button type="button" data-v="135">135</button></div>
+<canvas id="curve" role="img" aria-label="スイングスピードとヒットの本数の関係。動かした範囲だけ線が現れる"></canvas></div>
+</div>
+<div class="open"><button type="button">120km/hの理由を見る</button></div>
+<div class="find" hidden aria-live="polite">
+<div><h3>野手の間と頭上を抜ける</h3><p id="f1"></p></div>
+<div><h3>その先は、伸びがゆるやかになる</h3><p id="f2"></p></div>
+<div><h3>平均の、少し上にある</h3><p>高校生の平均は115.5km/hという研究がある。120は平均より4.5速いだけで、遠すぎる数字ではない。</p></div>
+<div class="end"><h3 id="f3"></h3><p id="f4"></p></div></div>
+<details><summary>計算の前提と出典</summary><ul>
+<li>スイングスピードはバットの先端の速度。芯の速度はその88%と仮定（下の2つの研究の平均値から逆算した目安）</li>
+<li>打球速度＝0.2×本塁での球速＋1.2×芯の速度。投球は130km/h、本塁では90%に減速と仮定</li>
+<li>打球角度8〜36度、左右40度ずつに均等に飛ぶと仮定。空気抵抗とバックスピン（2,000rpm）を含めて計算</li>
+<li>野手は定位置から0.5秒後に動き出し、秒速7mで落下点へ向かうと仮定。両翼95m・中堅118m</li>
+<li>芯を外した打球、ゴロ、三振は含まないため、実際の打率ではない</li>
+<li>先端の速度の平均115.5km/h（標準偏差9.9、328名）：蔭山ほか「発達段階の異なる野球選手およびプロ野球選手のバットスイングの特徴」野球科学研究 2, 2018</li>
+<li>ティー打撃の打球速度の平均121.6km/h：吉野・杉山「野球選手の体格・体力及び運動能力の発達的特徴」愛媛大学教育学部紀要 54(1), 2007</li>
+<li>打球速度の式：<a href="https://blogs.fangraphs.com/the-physics-of-the-torpedo-bat" target="_top">The Physics of the Torpedo Bat（FanGraphs）</a></li></ul></details>
+</div></section>
+
+<style>
+#value{padding:20vh 0}
+#value p{font-size:clamp(30px,5.6vw,82px);line-height:1.45;font-weight:500}
+#value small{display:block;font-size:16px;line-height:1.9;color:var(--sub);font-weight:400;margin-top:34px;max-width:36em}
+</style>
+<section id="value"><div class="wrap"><p><span class="br">「勝ち」よりも</span><br><span class="br">「価値」のある野球を。</span></p><small>好きなことを通じて、生涯輝く人を育てる。自分の動きから課題を見つけ、改善する力は、社会に出てからも必ず役に立つと考えています。</small></div></section>
+
+<style>
+#practice .wide{height:min(72vh,720px)}
+#practice .g{display:grid;grid-template-columns:5fr 7fr;gap:40px 72px;padding-block:88px 130px}
+#practice .t{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+#practice h3{font-size:22px;line-height:1.5;margin-bottom:12px}#practice .t p{color:var(--sub)}
+#practice .t .slot{aspect-ratio:4/5;margin-bottom:26px}
+@media(max-width:820px){#practice .g{grid-template-columns:1fr;padding-block:56px 84px}#practice .t{gap:20px}#practice .wide{height:56vw}#practice h3{font-size:18px}#practice .t p{font-size:15px}}
+</style>
+<section id="practice">
+<!-- 写真の差し替え：style="background-image:url('画像のURL')" を付けて、中の文字を消す -->
+<div class="slot wide">写真：グラウンド全体、またはラプソードでの計測<br>横長 21:9</div>
+<div class="wrap g"><h2><span class="br">練習は、</span><br><span class="br">自分で設計する。</span></h2>
+<div class="t"><div><div class="slot">写真：個人での練習<br>縦長 4:5</div><h3>フレキシブルタイム</h3><p>自分の課題と向き合い、練習を自分で考える時間。得意を伸ばす、苦手を克服する、前の試合を振り返る。</p></div>
+<div><div class="slot">写真：チームでの連携<br>縦長 4:5</div><h3>コアタイム</h3><p>一人ひとりが育てた力を、チームとして一つにまとめる時間。</p></div></div></div>
+</section>
+
+<style>
+#numbers{border-top:1px solid var(--line);padding:110px 0 130px}
+#numbers .g{display:grid;grid-template-columns:3fr 6fr 3fr;gap:56px;margin-top:64px;align-items:end}
+.dots{display:grid;gap:8px;justify-content:start}.dots i{width:14px;height:14px;border-radius:50%;background:var(--ink)}
+#numbers .dots{height:118px;align-content:end}
+#numbers b{display:block;font-weight:500;font-size:clamp(44px,5.4vw,76px);line-height:1.1;margin-top:24px;font-variant-numeric:tabular-nums}#numbers b small{font-size:.36em;margin:0 3px}
+#numbers p{color:var(--sub)}
+@media(max-width:820px){#numbers{padding:72px 0 84px}#numbers .g{grid-template-columns:1fr 1fr;gap:44px 24px;margin-top:40px}#numbers .g>:nth-child(2){grid-column:1/-1;grid-row:1}#numbers .g .dots{height:auto!important}#numbers .g>:nth-child(2) .dots{gap:min(6px,1.5vw)}#numbers .g>:nth-child(2) i{width:min(10px,2.6vw);height:min(10px,2.6vw)}#numbers .g>:not(:nth-child(2)) .dots{height:auto}}
+</style>
+<section id="numbers"><div class="wrap"><h2>数字で見る活動</h2><div class="g">
+<div><div class="dots" data-n="7" data-c="7" data-k="6"></div><b>6<small>日</small></b><p>1週間の活動日数</p></div>
+<div><div class="dots" data-n="80" data-c="20"></div><b><small>約</small>80<small>試合</small></b><p>1年間の練習試合。主に日曜日に行います</p></div>
+<div><div class="dots" data-n="1" data-c="1"></div><b>1<small>人</small>1<small>台</small></b><p>全員がiPadを活用</p></div>
+</div></div></section>
+
+<style>
+#news{padding:130px 0}
+#news .g{display:grid;grid-template-columns:4fr 8fr;gap:40px 72px;align-items:start}
+#news .g>p{color:var(--sub)}#news details{border-top:1px solid var(--line)}#news details:last-of-type{border-bottom:1px solid var(--line)}
+#news summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:7.5em 1fr 20px;gap:16px;align-items:center;padding:24px 0;font-size:19px;font-weight:500;line-height:1.5}
+#news summary::-webkit-details-marker{display:none}#news summary:hover{color:var(--key)}#news summary:focus-visible,#news button:focus-visible{outline:2px solid var(--key);outline-offset:3px}
+#news time{font-size:15px;font-weight:400;color:var(--sub);font-variant-numeric:tabular-nums}#news summary svg{width:20px}#news details[open] summary .v{display:none}
+#news .b{padding:0 0 34px 8.5em;color:var(--sub)}#news .b p{white-space:pre-line;max-width:38em}#news .b a{display:inline-block;margin-top:12px;color:var(--key);line-height:44px}#news .b img{display:block;width:100%;margin-bottom:20px}
+#news button{font:500 16px "IBM Plex Sans JP",sans-serif;margin-top:28px;min-height:48px;padding:0 24px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+@media(max-width:820px){#news{padding:84px 0}#news .g{grid-template-columns:1fr}#news summary{grid-template-columns:1fr 20px;gap:2px 16px}#news time{grid-column:1/-1}#news .b{padding-left:0}}
+</style>
+<section id="news"><div class="wrap g"><h2>活動記録</h2><div id="newslist"></div></div></section>
+
+<style>
+#insta{padding:0 0 130px}
+#insta .g{display:grid;grid-template-columns:4fr 8fr;gap:36px 72px;align-items:start}
+#insta p{color:var(--sub);margin-top:18px}#insta .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;margin-top:26px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500}#insta .btn:hover{background:var(--key)}
+#insta .frame{background:#f2f3f6;padding:clamp(10px,2vw,24px)}#insta iframe{display:block;width:100%;max-width:540px;height:560px;margin:auto;border:0;background:#fff}
+@media(max-width:820px){#insta{padding-bottom:84px}#insta .g{grid-template-columns:1fr}#insta .frame{margin-inline:-8px}}
+</style>
+<section id="insta"><div class="wrap g"><div><h2><span class="br">日々の様子は、</span><span class="br">Instagramで。</span></h2><p>練習や試合、合宿の様子を更新しています。</p><a class="btn" href="https://www.instagram.com/sakurabbc/" target="_top">@sakurabbc を見る</a></div>
+<div class="frame"><iframe src="https://www.instagram.com/sakurabbc/embed/" title="桜丘高校硬式野球部のInstagram最新投稿" loading="lazy" scrolling="no"></iframe></div></div></section>
+
+<style>
+#students{background:var(--ink);color:#fff;padding:130px 0}
+#students .g{display:grid;grid-template-columns:7fr 5fr;gap:56px 88px;align-items:center}
+#students .dots{grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.7vw,24px);justify-content:stretch}
+#students .dots i{width:100%;height:auto;aspect-ratio:1;background:#fff}#students .dots i:last-child{background:var(--key)}
+#students h2{font-size:clamp(30px,4.1vw,58px)}#students p{margin-top:28px;color:#c6cad6;max-width:32em}#students .cap{font-size:14px;margin-top:22px}
+@media(max-width:820px){#students{padding:84px 0}#students .g{grid-template-columns:1fr}#students .dots{grid-template-columns:repeat(10,1fr)}}
+</style>
+<section id="students"><div class="wrap g"><div><h2><span class="br">高校野球ができるのは、</span><br><span class="br">2年6か月。</span></h2><p>もし今、野球を続けるか迷っているなら、ぜひ続けてほしい。たとえ桜丘でなくても。それが、高校野球を経験した監督からのメッセージです。</p><p>桜丘に来てくれたら、一緒に野球ができることを楽しみにしています。</p></div>
+<div><div class="dots" data-n="30"></div><p class="cap">点の一つが1か月。全部で30か月</p></div></div></section>
+
+<style>
+#visit{padding:130px 0 60px}
+#visit .g{display:grid;grid-template-columns:5fr 7fr;gap:56px 88px;align-items:start}
+#visit .s{color:var(--sub);margin-top:20px}#visit dl{margin:40px 0 0}#visit dt{font-size:14px;color:var(--sub)}#visit dd{margin:0 0 8px;font-size:18px;font-weight:500;overflow-wrap:anywhere}#visit dd a{text-underline-offset:5px;display:inline-block;line-height:44px}#visit dd a:hover{color:var(--key)}
+#visit form{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px}#visit label{display:block;font-size:15px;font-weight:500}#visit .w{grid-column:1/-1}
+#visit input,#visit select,#visit textarea{display:block;width:100%;margin-top:8px;font:400 16px/1.6 "IBM Plex Sans JP",sans-serif;color:var(--ink);background:#f2f3f6;border:1px solid transparent;border-radius:0;min-height:52px;padding:12px 14px}
+#visit textarea{min-height:150px;resize:vertical}#visit :is(input,select,textarea):focus{outline:2px solid var(--ink);background:#fff}
+#visit button,#visit .mail{font:500 17px/1.4 "IBM Plex Sans JP",sans-serif;min-height:56px;padding:0 30px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+#visit button:hover,#visit .mail:hover{background:var(--key);border-color:var(--key);color:#fff}#visit button:focus-visible,#visit .mail:focus-visible{outline:2px solid var(--key);outline-offset:3px}
+#visit .sub{background:#fff;color:var(--ink)}
+#done[hidden]{display:none}#done h3{font-size:22px}#done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.8 "IBM Plex Sans JP",sans-serif;background:#f2f3f6;padding:20px;margin:18px 0}#done .row{display:flex;flex-wrap:wrap;gap:12px}#done p{margin-top:16px;color:var(--sub);font-size:15px}
+footer{display:flex;flex-wrap:wrap;gap:6px 32px;color:var(--sub);font-size:14px;margin-top:110px;border-top:1px solid var(--line);padding-top:28px}footer a{line-height:44px}footer{align-items:center}
+@media(max-width:820px){#visit{padding-top:84px}#visit .g{grid-template-columns:1fr}#visit form{grid-template-columns:1fr}footer{margin-top:72px}}
+</style>
+<section id="visit"><div class="wrap"><div class="g">
+<div><h2><span class="br">まずは、</span><span class="br">見に来てください。</span></h2><p class="s">どんな小さな質問でも構いません。少しでも興味があれば、気軽にご連絡ください。</p>
+<dl><dt>メール</dt><dd><a href="mailto:information@sakuragaoka.ac.jp" target="_top">information@sakuragaoka.ac.jp</a></dd><dt>電話</dt><dd><a href="tel:0339106161" target="_top">03-3910-6161</a></dd></dl></div>
+<div><form id="form">
+<label>ご用件<select name="kind"><option>練習の見学</option><option>入部・進学の相談</option><option>練習試合の申し込み</option><option>データ・ICT活用について</option><option>その他</option></select></label>
+<label>お立場<select name="who"><option>中学生</option><option>保護者</option><option>学校・チーム関係者</option><option>その他</option></select></label>
+<label>お名前<input name="name" required autocomplete="name"></label>
+<label>見学の希望日（任意）<input name="day" placeholder="例：1月の土曜日"></label>
+<label class="w">お問い合わせ内容<textarea name="text" required></textarea></label>
+<div class="w"><button type="submit">メールの文面を作る</button></div></form>
+<div id="done" hidden tabindex="-1"><h3>文面ができました。まだ送信されていません</h3><pre></pre><div class="row"><a class="mail" target="_top">メールアプリで開く</a><button type="button" class="sub" data-a="copy">文面をコピー</button><button type="button" class="sub" data-a="back">書き直す</button></div><p aria-live="polite">メールアプリが開かないときは、文面をコピーして information@sakuragaoka.ac.jp へお送りください。</p></div></div>
+</div><footer><span>桜丘高等学校 硬式野球部</span><span>東京都北区滝野川1-51-12</span><a href="#insta">Instagram</a><a href="https://sakuragaoka.ac.jp/" target="_top">桜丘中学・高等学校</a></footer></div></section>
+
+<script>
+/* =====================================================
+   活動記録：ここに足すだけで更新できます（日付の新しい順に自動で並びます）
+   1件分の { } をコピーして、日付・題名・本文を書き換えてください
+   body は改行もそのまま反映。photo（画像のURL）と link は、なければ書かなくて大丈夫です
+   ===================================================== */
+const NEWS=[
+{date:'2023-09-11',title:'東京MXテレビで特集されました',body:`クラウドを扱う番組で、ICTを活用した桜丘の野球が紹介されました。好きなことに、知的好奇心を持って取り組む部員の様子をご覧ください。`,link:'https://www.youtube.com/watch?v=qR1wMLFuC1U&t=799s',linkText:'YouTubeで見る'},
+{date:'2022-08-04',title:'自分に必要なことを考える',body:`桜丘には、自分のための練習時間「フレキシブルタイム」があります。
+現状と理想を書き出し、その差を埋める練習を自分で考える。顧問はタブレット上で意見を返します。自分の野球を、自分で考え、自分で動かしていきます。`},
+{date:'2021-09-14',title:'受験生の皆さんへ',body:`思うように野球ができないという中学生の声を多く聞きます。
+時間や場所が限られているからこそ、効率よく練習する力が身につきます。野球を続けられる場所を、ぜひ探してみてください。`},
+{date:'2021-01-15',title:'野球以外にも目を向けよう',body:`野球ができない時間を、興味の幅を広げる時間に。
+自分の武器は多いほどよく、別の経験が野球につながることもあります。一段階成長した皆さんとグラウンドで会えるのを楽しみにしています。`}
+];
+</script>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+$$('.dots').forEach(d=>{const{n,c,k}=d.dataset;if(c)d.style.gridTemplateColumns=`repeat(${c},auto)`;d.setAttribute('aria-hidden',true);d.innerHTML=Array.from({length:+n},(_,i)=>`<i${k&&i>=+k?' style="background:var(--line)"':''}></i>`).join('')});
+
+/* ---------- ページ内の移動とスマホ用メニュー ---------- */
+{const hd=$('header'),mb=$('#menu'),tog=o=>{hd.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'閉じる':'メニュー'};
+mb.addEventListener('click',()=>tog(!hd.classList.contains('open')));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&hd.classList.contains('open')){tog(false);mb.focus()}});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){const id=a.getAttribute('href').slice(1),t=document.getElementById(id);if(t){e.preventDefault();tog(false);id==='top'?scrollTo(0,0):t.scrollIntoView()}}else if(!e.target.closest('header'))tog(false)});
+const ls=$$('#nav a'),ts=ls.map(a=>a.hash==='#top'?$('#story'):$(a.hash));let nq=0;const mark=()=>{nq=0;let c=0;ts.forEach((t,i)=>{if(t.getBoundingClientRect().top<innerHeight*.4)c=i});ls.forEach((a,i)=>i===c?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};addEventListener('scroll',()=>{nq||=requestAnimationFrame(mark)},{passive:true});mark();
+addEventListener('message',e=>{if(!/instagram\.com$/.test(e.origin))return;try{const d=JSON.parse(e.data),h=d.type==='MEASURE'&&d.details.height;if(h>200&&h<1600)$('#insta iframe').style.height=h+'px'}catch{}})}
+/* ---------- 問い合わせ ---------- */
+{const TO='information@sakuragaoka.ac.jp',fm=$('#form'),dn=$('#done'),msg=$('p',dn);let full='';
+fm.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(fm)),sub=`【硬式野球部】${d.kind}（${d.name}）`,body=`桜丘高校硬式野球部 ご担当者様\n\nご用件：${d.kind}\nお立場：${d.who}\nお名前：${d.name}\n${d.day?`見学の希望日：${d.day}\n`:''}\n${d.text}\n`;
+ full=`宛先：${TO}\n件名：${sub}\n\n${body}`;$('pre',dn).textContent=full;$('.mail',dn).href=`mailto:${TO}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body.replace(/\n/g,'\r\n'))}`;fm.hidden=true;fm.style.display='none';dn.hidden=false;dn.focus({preventScroll:true})});
+dn.addEventListener('click',async e=>{const a=e.target.dataset?.a;if(a==='back'){dn.hidden=true;fm.hidden=false;fm.style.display=''}if(a==='copy'){try{await navigator.clipboard.writeText(full);msg.textContent='コピーしました。メールに貼り付けてお送りください。'}catch{const r=document.createRange();r.selectNodeContents($('pre',dn));getSelection().removeAllRanges();getSelection().addRange(r);msg.textContent='文面を選択しました。長押し、または Ctrl+C（Macは⌘+C）でコピーしてください。'}}})}
+/* ---------- 活動記録の表示 ---------- */
+{const box=$('#newslist'),el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e},list=[...NEWS].sort((a,b)=>b.date.localeCompare(a.date));let n=5;
+const show=()=>{box.replaceChildren(...list.slice(0,n).map(a=>{const s=el('summary',{},el('time',{textContent:a.date.replace(/-/g,'.'),dateTime:a.date}),el('span',{textContent:a.title}));s.insertAdjacentHTML('beforeend','<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 10h16"/><path class="v" d="M10 2v16"/></svg>');
+ const b=el('div',{className:'b'});if(a.photo)b.append(el('img',{src:a.photo,alt:a.title,loading:'lazy'}));b.append(el('p',{textContent:a.body.trim()}));if(/^https:/.test(a.link||''))b.append(el('a',{href:a.link,target:'_top',textContent:a.linkText||'くわしく見る'}));return el('details',{},s,b)}));
+ if(list.length>n){const m=el('button',{type:'button',textContent:'過去の記録を見る'});m.onclick=()=>{n=1e4;show()};box.append(m)}};show()}
+
+/* ---------- 点のデータ ---------- */
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),mix=(a,b,t)=>a+(b-a)*t,ease=t=>t*t*(3-2*t),seg=(p,a,b)=>cl((p-a)/(b-a));
+let sd=20261;const rnd=()=>{sd=sd*16807%2147483647;return sd/2147483647},nrm=()=>Math.sqrt(-2*Math.log(rnd()+1e-9))*Math.cos(6.28318*rnd());
+const css=getComputedStyle(document.documentElement),V=n=>css.getPropertyValue(n).trim(),COL=[V('--key'),V('--ink'),V('--blue'),V('--teal')];
+const L=84,J=80,N=L*J;
+// 球種：名前・横変化・縦変化・ばらつき・軌道の山・割合
+const PT=[['ストレート',23,43,5,.10],['チェンジアップ',36,21,5.2,.22],['スライダー',-15,5,5.4,.26],['カーブ',-30,-33,6,.56]],MIXR=[.46,.64,.86,1];
+const pick=u=>MIXR.findIndex(m=>u<=m);
+const pitch=Array.from({length:J},(_,j)=>{const k=pick((j+.5)/J);return{k,y:1.72+nrm()*.035,z:nrm()*.05,ye:mix(.72,.55,k/3)+nrm()*.17,ze:nrm()*.17-PT[k][1]*.002,h:PT[k][4]}});
+const seamAt=t=>{const a=.42,al=Math.PI/2-(Math.PI/2-a)*Math.cos(t),b=t/2+a*Math.sin(2*t);return[Math.sin(al)*Math.cos(b),Math.sin(al)*Math.sin(b),Math.cos(al)]};
+const P=[];let zoneN=Array(9).fill(0);
+for(let i=0;i<N;i++){
+ const o={r:rnd()};
+ // 0 ボール：縫い目と球面
+ if(i%5===0){const t=i/N*4*Math.PI,p=seamAt(t),q=seamAt(t+.01),d=q.map((v,n)=>v-p[n]),l=Math.hypot(...d),T=d.map(v=>v/l),B=[p[1]*T[2]-p[2]*T[1],p[2]*T[0]-p[0]*T[2],p[0]*T[1]-p[1]*T[0]];
+  const tick=Math.floor(i/5/12)*60/N*4*Math.PI,p0=seamAt(tick),u=(i/5%12)/11*2-1,a=Math.abs(u);o.b=p0.map((v,n)=>v+B[n]*u*.1+T[n]*a*.07);o.s=1}
+ else{const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.399963;o.b=[Math.cos(a)*r,y,Math.sin(a)*r];o.s=0}
+ // 1 軌道
+ const pt=pitch[i/L|0],s=(i%L)/(L-1);o.t=[s,mix(pt.y,pt.ye,s)+pt.h*4*s*(1-s)*.55,mix(pt.z,pt.ze,s*s)];o.k=pt.k;
+ // 2 変化量
+ const m=PT[o.k];o.m=[m[1]+nrm()*m[3],m[2]+nrm()*m[3]*1.05];
+ // 3 配球（ゾーンの幅・高さを1とする）
+ do o.z=[nrm()*.36+.1,nrm()*.36+.08];while(Math.abs(o.z[0])>.92||Math.abs(o.z[1])>.74);const cx=Math.floor((o.z[0]+.5)*3),cy=Math.floor((o.z[1]+.5)*3);o.in=cx>=0&&cx<3&&cy>=0&&cy<3;if(o.in)zoneN[cy*3+cx]++;
+ // 4 打球：方向と距離(m)
+ let A;do A=nrm()*.38;while(Math.abs(A)>.77);const g=rnd();let D=g<.45?5+Math.abs(nrm())*25:g<.8?62+nrm()*13:84+nrm()*11;const F=96+23*Math.cos(A*2);o.f=[A,cl(D,4,F+9)];o.far=o.f[1]>F*.79;
+ P.push(o)}
+const color=[o=>o.s?0:1,o=>o.k,o=>o.k,o=>o.in?0:1,o=>o.far?0:1];
+P.forEach(o=>o.c=color.map(f=>f(o)));
+
+/* ---------- 描画 ---------- */
+const cv=$('#story canvas'),g=cv.getContext('2d'),steps=$$('#story .step'),story=$('#story'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,U=1,X=0,Y=0,D=1,tall=false,pos=0,mx=0,my=0,tx=0,ty=0,hov=null,raf=0;
+// 縦長画面：文章の高さをそろえ、残りを図に使う
+function area(els,H,on){els.forEach(e=>e.style.minHeight='');if(!on)return H;const m=Math.max(...els.map(e=>e.offsetHeight));els.forEach(e=>e.style.minHeight=m+'px');return Math.max(150,H-70-m-62-14)}
+function size(){D=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*D;cv.height=H*D;tall=W<=H||W<=820&&H>=560;const z=area(steps,H,tall);U=tall?Math.min(W*.42,z/2.36):Math.min(W*.245,(H-64)*.41);X=tall?W/2:Math.min(W*.685,W/2+330);Y=tall?70+z/2:64+(H-64)*.5}
+const SX=()=>tall?2.02:2.3;
+const proj=[
+ (o,a)=>{let[x,y,z]=o.b;const c1=Math.cos(a[0]),s1=Math.sin(a[0]),c2=Math.cos(a[1]),s2=Math.sin(a[1]);let x1=x*c1+z*s1,z1=-x*s1+z*c1,y1=y*c2-z1*s2,z2=y*s2+z1*c2;const R=U*1.12,sh=x1*.5+y1*.62-z2*.35;
+  return[X+x1*R,Y+y1*R,z2<0?0:o.s?1.5:.5+cl(sh+.45)*1.25,z2<0?0:o.s?1:.28+cl(sh+.5)*.72]},
+ o=>[X+(o.t[0]-.5)*U*SX()+o.t[2]*U*.35,Y+U*.78-o.t[1]*U*.94+o.t[2]*U*.16,.95,.8],
+ o=>[X+o.m[0]/58*U,Y-o.m[1]/58*U,1.15,.62],
+ o=>[X+o.z[0]*U*1.16,Y+o.z[1]*U*1.4,1.1,o.in?.72:.4],
+ o=>{const d=o.f[1]/119*U*1.95;return[X+Math.sin(o.f[0])*d,Y+U*.98-Math.cos(o.f[0])*d,1.15,o.far?.85:.45]}];
+const text=(s,x,y,al='center',c='#5b6070',f=13)=>{g.font=`500 ${f}px "IBM Plex Sans JP",sans-serif`;g.textAlign=al;g.fillStyle=c;g.fillText(s,x,y)};
+const ln=(...p)=>{g.beginPath();p.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.stroke()};
+const axes=[()=>{},
+ ()=>{const y=Y+U*.78,x=s=>X+(s-.5)*U*SX();ln([x(0),y],[x(1),y]);for(const m of[0,5,10,15,18.44]){const q=x(m/18.44);ln([q,y],[q,y+7]);text(m,q,y+24,m>18?'right':'center')}text('投手板からの距離（m）',x(0),y+46,'left');g.strokeStyle=COL[1];const a=.22*U;g.strokeRect(x(1)-a*.28,y-1.02*U*.94,a*.56,.58*U*.94)},
+ ()=>{ln([X-U*1.04,Y],[X+U*1.04,Y]);ln([X,Y-U*1.04],[X,Y+U*1.04]);for(const v of[-50,-25,25,50]){const d=v/58*U;ln([X+d,Y],[X+d,Y+6]);ln([X-6,Y-d],[X,Y-d]);if(Math.abs(v)>30){text((v>0?'+':'−')+50,X+d,Y+22);text((v>0?'+':'−')+50,X-12,Y-d+5,'right')}}
+  text('縦の変化（cm）',X+10,Y-U*1.0,'left');text('横の変化（cm）',X-U*1.04,Y-10,'left');},
+ ()=>{const w=U*1.16,h=U*1.4,x=X-w/2,y=Y-h/2;for(const i of[1,2]){ln([x+w*i/3,y],[x+w*i/3,y+h]);ln([x,y+h*i/3],[x+w,y+h*i/3])}g.strokeStyle=COL[1];g.lineWidth=1.5;g.strokeRect(x,y,w,h);},
+ ()=>{const k=U*1.95/119,hx=X,hy=Y+U*.98,pt=(a,d)=>[hx+Math.sin(a)*d*k,hy-Math.cos(a)*d*k],arc=(f)=>{g.beginPath();for(let a=-.7854;a<=.786;a+=.02)g.lineTo(...pt(a,f(a)));g.stroke()};
+  arc(a=>96+23*Math.cos(a*2));arc(()=>60);ln(pt(-.7854,96),pt(0,0),pt(.7854,96));ln(pt(-.7854,27.4),pt(0,38.8),pt(.7854,27.4));text('60m',...pt(.7854,60).map((v,i)=>v+(i?14:8)),'left');text('打球の方向と距離',hx,hy+26)}];
+const label=(t,x,y,al,c,f)=>{g.font=`600 ${f}px "IBM Plex Sans JP",sans-serif`;g.textAlign=al;g.lineJoin='round';g.lineWidth=5;g.strokeStyle='#fff';g.strokeText(t,x,y);g.fillStyle=c;g.fillText(t,x,y)};
+const over={2:()=>[[40,45,'left'],[36,5,'center'],[-15,-14,'center'],[-30,-53,'center']].forEach(([x,y,al],k)=>label(PT[k][0],X+x/58*U,Y-y/58*U,al,COL[k],14)),
+ 3:()=>zoneN.forEach((n,i)=>{const f=tall?14:18;label((n/N*100).toFixed(1)+'%',X+U*1.16*((i%3+.5)/3-.5),Y+U*1.4*(((i/3|0)+.5)/3-.5)+f*.35,'center',COL[1],f)})};
+function frame(now){raf=0;const r=story.getBoundingClientRect();if(r.bottom<0)return;
+ const p=cl(-r.top/(r.height-innerHeight)),goal=p*4.35;pos=still?Math.round(goal):Math.abs(goal-pos)<.001?goal:pos+(goal-pos)*.13;tx+=(mx-tx)*.07;ty+=(my-ty)*.07;
+ const v=cl(pos,0,4),n=Math.min(3,Math.floor(v)),T=seg(v-n,.3,.92),ang=[(still?0:now*.00013)+pos*1.4+tx*.5+.5,.35+ty*.35];
+ g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);
+ for(let s=1;s<5;s++){const a=1-seg(Math.abs(v-s),.05,.3);if(a>0){g.globalAlpha=a;g.strokeStyle='#b9bdc9';g.lineWidth=1;axes[s]()}}
+ const A=proj[n],B=proj[n+1],bins=[[],[],[],[]];
+ for(const o of P){const t=ease(cl(T*1.45-o.r*.45));let q;if(t<=0)q=A(o,ang);else if(t>=1)q=B(o,ang);else{const a=A(o,ang),b=B(o,ang),w=Math.sin(t*Math.PI)*(o.r-.5)*U*.22;q=[mix(a[0],b[0],t)+w,mix(a[1],b[1],t)-w*.6,mix(a[2],b[2],t),mix(a[3],b[3],t)]}
+  if(q[3]>.02)bins[o.c[t<.5?n:n+1]].push(q)}
+ const z=tall?.8:cl(U/300,.8,1.35);[1,3,2,0].forEach(c=>{g.fillStyle=COL[c];for(const q of bins[c]){g.globalAlpha=q[3];const d=q[2]*z;if(d<1.15){const k=d*1.75;g.fillRect(q[0]-k/2,q[1]-k/2,k,k)}else{g.beginPath();g.arc(q[0],q[1],d,0,6.2832);g.fill()}}});
+ for(const s of[2,3]){const a=1-seg(Math.abs(v-s),.05,.25);if(a>0){g.globalAlpha=a;over[s]()}}
+ // 変化量の図では、カーソルを合わせた球の値を表示
+ if(hov&&Math.abs(v-2)<.12){let b=null,m=400;for(const o of P){const q=proj[2](o),e=(q[0]-hov[0])**2+(q[1]-hov[1])**2;if(e<m){m=e;b=[o,q]}}
+  if(b){const[o,q]=b,sg=x=>(x<0?'−':'+')+Math.abs(x).toFixed(0);g.globalAlpha=1;g.strokeStyle=COL[o.k];g.lineWidth=2;g.beginPath();g.arc(q[0],q[1],7,0,7);g.stroke();const s=`${PT[o.k][0]}　横 ${sg(o.m[0])}cm　縦 ${sg(o.m[1])}cm`;g.font='500 14px "IBM Plex Sans JP",sans-serif';const w=g.measureText(s).width+24,x=cl(q[0]-w/2,8,W-w-8);g.fillStyle=COL[1];g.fillRect(x,q[1]-50,w,34);text(s,x+12,q[1]-28,'left','#fff',14)}}
+ g.globalAlpha=1;steps.forEach((e,i)=>{const d=v-i;e.style.opacity=1-seg(Math.abs(d),.2,.42)});
+ if(pos!==goal||!still&&v<.95||Math.abs(mx-tx)>.004||Math.abs(my-ty)>.004)kick()}
+const kick=()=>{raf||=requestAnimationFrame(frame)};
+addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{size();kick()});
+$('#story .stage').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();hov=[e.clientX-r.left,e.clientY-r.top];mx=hov[0]/W-.5;my=hov[1]/H-.5;kick()});
+$('#story .stage').addEventListener('pointerleave',()=>{hov=null;mx=my=0});
+size();kick();document.fonts?.ready.then(()=>{size();kick()});
+/* ---------- 冬の導入：散らばる→積み上がる→120 ---------- */
+{const sec=$('#winter'),c=$('canvas',sec),g=c.getContext('2d'),st=$$('.step',sec),M=1100;let w=0,h=0,d=1,u=1,cx=0,cy=0,pos=0,id=0,num=[];
+const q=Array.from({length:M},(_,i)=>{const a=rnd()*6.2832,R=Math.sqrt(rnd());return{r:rnd(),a:[Math.cos(a)*R*1.28,Math.sin(a)*R*1.08],p:rnd()*6.28,v:.4+rnd()}});
+// 積み上げ：右へ行くほど高い列
+{const C=20,hs=Array.from({length:C},(_,k)=>14+k*4.3),sum=hs.reduce((a,b)=>a+b);let k=0,n=0,cap=Math.round(hs[0]/sum*M);q.forEach(o=>{if(n>=cap&&k<C-1){k++;n=0;cap=Math.round(hs[k]/sum*M)}o.b=[(k+.5)/C*2.3-1.15+(n%2-.5)*.052,.93-(n>>1)*.0395];o.top=n>=cap-2;n++})}
+const glyph=()=>{const o=document.createElement('canvas');o.width=600;o.height=260;const x=o.getContext('2d',{willReadFrequently:true});x.font='600 250px "IBM Plex Sans JP",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('120',300,138,590);const D=x.getImageData(0,0,600,260).data;let pts=[],s=12,prev;do{prev=pts;pts=[];for(let y=s/2;y<260;y+=s)for(let X=s/2;X<600;X+=s)if(D[((y|0)*600+(X|0))*4+3]>120)pts.push([(X-300)/235,(y-130)/235]);s-=.25}while(pts.length<=M&&s>3);pts=prev;for(let i=pts.length-1;i>0;i--){const j=rnd()*(i+1)|0;[pts[i],pts[j]]=[pts[j],pts[i]]}num=pts};
+const fit=()=>{d=Math.min(devicePixelRatio||1,2);w=c.clientWidth;h=c.clientHeight;c.width=w*d;c.height=h*d;const t=w<=h||w<=820&&h>=560;const z=area(st,h,t);u=t?Math.min(w*.4,z/2.26):Math.min(w*.235,(h-64)*.41);cx=t?w/2:Math.min(w*.69,w/2+340);cy=t?70+z/2:64+(h-64)*.5};
+const go=now=>{id=0;const b=sec.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;const goal=cl(-b.top/(b.height-innerHeight))*2.5;pos=still?Math.min(2,Math.round(goal)):Math.abs(goal-pos)<.001?goal:pos+(goal-pos)*.12;const v=Math.min(2,pos),n=Math.min(1,v|0),T=seg(v-n,.3,.9),tm=still?0:now*.0005;
+ g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);const z=cl(u/300,.62,1.3);
+ q.forEach((o,i)=>{const N=num[i%num.length],t=ease(cl(T*1.5-o.r*.5)),S=[[o.a[0]+Math.sin(tm*o.v+o.p)*.07,o.a[1]+Math.cos(tm*o.v*.8+o.p)*.07],o.b,N],A=S[n],B=S[n+1],k=n+t,hot=k>1.5||k>.5&&o.top;g.globalAlpha=k<.5?.35+.5*o.r:.95;g.fillStyle=hot?'#f0437f':'#fff';g.beginPath();g.arc(cx+mix(A[0],B[0],t)*u,cy+mix(A[1],B[1],t)*u,(k>1.5?3:2.5)*z,0,6.2832);g.fill()});
+ g.globalAlpha=1;st.forEach((e,i)=>e.style.opacity=1-seg(Math.abs(v-i),.2,.42));$('.hint',sec).style.opacity=1-seg(v,1.2,1.5);if(pos!==goal||!still&&v<.95)run()},run=()=>{id||=requestAnimationFrame(go)};
+glyph();fit();run();addEventListener('scroll',run,{passive:true});addEventListener('resize',()=>{fit();run()});document.fonts?.load('600 250px "IBM Plex Sans JP"','120').then(()=>{glyph();fit();run()}).catch(()=>{})}
+
+/* ---------- なぜ120か：ヒットの割合を計算するワーク ---------- */
+{
+// 前提を変えるときはここだけ直す
+const SET={target:120,head:.88,q:.2,pitch:130,avg:115.5,sd:9.9};
+const R=Math.PI/180,FD=[[-28,72],[0,82],[28,72],[-38,31],[-14,40],[14,40],[38,31]].map(([a,d])=>[d*Math.sin(a*R),d*Math.cos(a*R)]),fence=a=>95+23*Math.cos(2*a*R);
+const fly=(ev,deg)=>{const m=.145,r=.0366,c0=.5*1.2*Math.PI*r*r/m,w=2000*2*Math.PI/60;let x=0,y=.9,vx=ev/3.6*Math.cos(deg*R),vy=ev/3.6*Math.sin(deg*R),t=0;const dt=.01;while(t<12){const s=Math.hypot(vx,vy),c=c0*s,L=1/(2.32+.4*s/(r*w)),ax=-c*.38*vx-c*L*vy,ay=-9.8-c*.38*vy+c*L*vx,px=x,py=y;vx+=ax*dt;vy+=ay*dt;x+=vx*dt;y+=vy*dt;t+=dt;if(y<0)return[px+(x-px)*py/(py-y),t]}return[x,t]};
+const vdc=(i,b)=>{let f=1,r=0;while(i){f/=b;r+=f*(i%b);i=i/b|0}return r},balls=Array.from({length:400},(_,i)=>[8+28*vdc(i+1,2),-40+80*vdc(i+1,3)]);
+const memo={},calc=v=>memo[v]||=(()=>{const ev=SET.q*SET.pitch*.9+(1+SET.q)*SET.head*v,tb=Array.from({length:30},(_,i)=>fly(ev,7.5+i));let n=0;
+ const p=balls.map(([a,d])=>{const k=a-7.5,i=k|0,f=k-i,D=mix(tb[i][0],tb[i+1][0],f),T=mix(tb[i][1],tb[i+1][1],f),x=D*Math.sin(d*R),y=D*Math.cos(d*R),hit=D>fence(d)+5||!FD.some(q=>Math.hypot(q[0]-x,q[1]-y)<=7*Math.max(0,T-.5));n+=hit;return[x,y,hit]});return{p,n:Math.round(n/4)}})();
+const fc=$('#field'),cc=$('#curve'),inp=$('#swing'),seen=new Set();let cur=110,shown=110,guess=0,open=false,rq=0;
+const prep=c=>{const g=c.getContext('2d'),d=Math.min(devicePixelRatio||1,2),w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*d)||c.height!==Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);return[g,w,h]};
+const tx=(g,s,x,y,al,c,f=13,wt=500)=>{g.font=`${wt} ${f}px "IBM Plex Sans JP",sans-serif`;g.textAlign=al;g.fillStyle=c;g.fillText(s,x,y)};
+function field(){const[g,w,h]=prep(fc),k=Math.min((h-22)/137,w/158),ox=w/2,oy=h-10,X=x=>ox+x*k,Y=y=>oy-y*k,P=(a,d)=>[X(d*Math.sin(a*R)),Y(d*Math.cos(a*R))];
+ g.lineWidth=1.2;g.strokeStyle='#b9bdc9';g.beginPath();g.moveTo(ox,oy);for(let a=-45;a<=45;a++)g.lineTo(...P(a,fence(a)));g.closePath();g.stroke();g.beginPath();g.moveTo(ox,oy);[[-45,27.4],[0,38.8],[45,27.4]].forEach(q=>g.lineTo(...P(...q)));g.closePath();g.stroke();
+ tx(g,'95m',P(-45,95)[0]-4,P(-45,95)[1]+18,'center','#5b6070');tx(g,'118m',ox,Y(118)+20,'center','#5b6070');
+ const lo=Math.floor(shown),a=calc(lo),b=calc(Math.min(140,lo+1)),f=shown-lo,rr=cl(w/170,2.4,3.6);
+ for(const H of[false,true]){g.fillStyle=H?COL[0]:'#a3a8b5';a.p.forEach((q,i)=>{const z=b.p[i];if((f<.5?q:z)[2]!==H)return;g.beginPath();g.arc(X(mix(q[0],z[0],f)),Y(mix(q[1],z[1],f)),rr,0,7);g.fill()})}
+ g.lineWidth=2.2;g.strokeStyle=COL[1];FD.forEach(q=>{g.beginPath();g.arc(X(q[0]),Y(q[1]),6.5,0,7);g.fillStyle='#fff';g.fill();g.stroke()})}
+function curve(){const[g,w,h]=prep(cc),x=v=>34+(v-95)/45*(w-46),y=n=>h-26-n/100*(h-50);g.lineWidth=1;g.strokeStyle='#d5d8df';
+ for(const n of[0,50,100]){g.beginPath();g.moveTo(34,y(n));g.lineTo(w-12,y(n));g.stroke();tx(g,n,27,y(n)+5,'right','#5b6070')}[100,110,120,130,140].forEach(v=>tx(g,v,x(v),h-6,'center','#5b6070'));
+ if(open){g.fillStyle='#dfe2e9';g.beginPath();g.moveTo(x(95),y(0));for(let v=95;v<=140;v++)g.lineTo(x(v),y(46*Math.exp(-(((v-SET.avg)/SET.sd)**2)/2)));g.lineTo(x(140),y(0));g.fill();g.strokeStyle=COL[0];g.lineWidth=1.5;g.beginPath();g.moveTo(x(SET.target),y(0));g.lineTo(x(SET.target),y(100)-4);g.stroke();tx(g,'高校生の分布',x(107),y(7),'center','#5b6070')}
+ g.strokeStyle=COL[1];g.lineWidth=2.5;g.lineJoin='round';g.beginPath();for(let v=95;v<140;v++)if(open||seen.has(v)&&seen.has(v+1)){g.moveTo(x(v),y(calc(v).n));g.lineTo(x(v+1),y(calc(v+1).n))}g.stroke();
+ g.fillStyle=COL[0];g.beginPath();g.arc(x(cur),y(calc(cur).n),6.5,0,7);g.fill();tx(g,'ヒットの本数（100本あたり）',34,12,'left','#5b6070')}
+const far=v=>Math.round(Math.max(...calc(v).p.map(q=>Math.hypot(q[0],q[1]))));
+const c5=()=>calc(105).n,cT=()=>calc(SET.target).n;
+function words(){const d=cT()-calc(cur).n;$('#f1').textContent=`105km/hで${c5()}本だったヒットが、120km/hでは${cT()}本。一番飛ぶ打球が約${far(120)-far(105)}m伸び、野手が追いつけない場所に落ち始める。`;
+ $('#f2').textContent=`105から120では${cT()-c5()}本増えるのに、120から135では${calc(135).n-cT()}本。同じ15km/hでも、効き目が大きいのは120までの区間。`;
+ $('#f3').textContent='120km/hは、努力が結果に変わりやすい場所にある。';
+ $('#f4').textContent=cur<SET.target?`今のスイングが${cur}km/hなら、120に届いたとき、芯で捉えた100本のうちヒットが${d}本増える計算。上のスライダーを自分の数字に合わせて、この冬に縮める差を確かめよう。`:cur===SET.target?'上のスライダーを今の自分の数字に合わせると、120に届いたときに増えるヒットの本数がわかる。':`今のスイングが${cur}km/hなら、目標の120はもう超えている。次は、芯で捉える確率と打球の角度を磨く番。`}
+function check(){const s=$('#why120 .say');if(!guess)return;if(seen.has(105)&&seen.has(SET.target)){const q=cT()/c5();s.textContent=`105km/hで${c5()}本、120km/hで${cT()}本。約${q.toFixed(1)}倍。${guess===3?'予想どおり。':'予想より大きな差。'}では、なぜ120なのだろう？`}else s.textContent='予想を記録。105と120のボタンを押して、ヒットの数を比べてみよう。'}
+function paint(){rq=0;shown=still||Math.abs(cur-shown)<.03?cur:shown+(cur-shown)*.2;field();if(shown!==cur)rq=requestAnimationFrame(paint)}
+function set(v){const a=Math.min(cur,v),b=Math.max(cur,v);cur=v;inp.value=v;seen.add(v);if(b-a<=4)for(let i=a;i<=b;i++)seen.add(i);$('#vv').textContent=v;$('#hh').textContent=calc(v).n;inp.setAttribute('aria-valuetext',`${v}km/h、100本中${calc(v).n}本がヒット`);curve();check();if(open)words();rq||=requestAnimationFrame(paint)}
+inp.addEventListener('input',()=>set(+inp.value));$$('#why120 .jump button').forEach(b=>b.addEventListener('click',()=>set(+b.dataset.v)));
+$$('#why120 .ops button').forEach(b=>b.addEventListener('click',()=>{guess=+b.dataset.g;$$('#why120 .ops button').forEach(e=>e.setAttribute('aria-pressed',e===b));check()}));
+$('#why120 .open button').addEventListener('click',()=>{open=true;$('#why120 .open').hidden=true;$('#why120 .find').hidden=false;words();curve()});
+const redo=()=>{field();curve()};addEventListener('resize',redo);document.fonts?.ready.then(redo);set(110);
+}
+}
+</script>
+</body>
+</html>
