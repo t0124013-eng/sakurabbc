@@ -219,7 +219,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 32px;color:var(--sub);font-size:14px;
 </style>
 <section id="visit"><div class="wrap"><div class="g">
 <div><h2><span class="br">まずは、</span><span class="br">見に来てください。</span></h2><p class="s">どんな小さな質問でも構いません。少しでも興味があれば、気軽にご連絡ください。</p>
-<dl><dt>メール</dt><dd><a href="mailto:information@sakuragaoka.ac.jp" target="_top">information@sakuragaoka.ac.jp</a></dd><dt>電話</dt><dd><a href="tel:0339106161" target="_top">03-3910-6161</a></dd></dl></div>
+<dl><dt>メール</dt><dd><a href="mailto:nakano@staff.sakuragaoka.ac.jp" target="_top">nakano@staff.sakuragaoka.ac.jp</a></dd><dt>電話</dt><dd><a href="tel:0339106161" target="_top">03-3910-6161</a></dd></dl></div>
 <div><form id="form">
 <label>ご用件<select name="kind"><option>練習の見学</option><option>入部・進学の相談</option><option>練習試合の申し込み</option><option>データ・ICT活用について</option><option>その他</option></select></label>
 <label>お立場<select name="who"><option>中学生</option><option>保護者</option><option>学校・チーム関係者</option><option>その他</option></select></label>
@@ -227,7 +227,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 32px;color:var(--sub);font-size:14px;
 <label>見学の希望日（任意）<input name="day" placeholder="例：1月の土曜日"></label>
 <label class="w">お問い合わせ内容<textarea name="text" required></textarea></label>
 <div class="w"><button type="submit">メールの文面を作る</button></div></form>
-<div id="done" hidden tabindex="-1"><h3>文面ができました。まだ送信されていません</h3><pre></pre><div class="row"><a class="mail" target="_top">メールアプリで開く</a><button type="button" class="sub" data-a="copy">文面をコピー</button><button type="button" class="sub" data-a="back">書き直す</button></div><p aria-live="polite">メールアプリが開かないときは、文面をコピーして information@sakuragaoka.ac.jp へお送りください。</p></div></div>
+<div id="done" hidden tabindex="-1"><h3>文面ができました。まだ送信されていません</h3><pre></pre><div class="row"><a class="mail" target="_top">メールアプリで開く</a><button type="button" class="sub" data-a="copy">文面をコピー</button><button type="button" class="sub" data-a="back">書き直す</button></div><p aria-live="polite">メールアプリが開かないときは、文面をコピーして nakano@staff.sakuragaoka.ac.jp へお送りください。</p></div></div>
 </div><footer><span>桜丘高等学校 硬式野球部</span><span>東京都北区滝野川1-51-12</span><a href="#insta">Instagram</a><a href="https://sakuragaoka.ac.jp/" target="_top">桜丘中学・高等学校</a></footer></div></section>
 
 <script>
@@ -260,7 +260,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 const ls=$$('#nav a'),ts=ls.map(a=>a.hash==='#top'?$('#story'):$(a.hash));let nq=0;const mark=()=>{nq=0;let c=0;ts.forEach((t,i)=>{if(t.getBoundingClientRect().top<innerHeight*.4)c=i});ls.forEach((a,i)=>i===c?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};addEventListener('scroll',()=>{nq||=requestAnimationFrame(mark)},{passive:true});mark();
 addEventListener('message',e=>{if(!/instagram\.com$/.test(e.origin))return;try{const d=JSON.parse(e.data),h=d.type==='MEASURE'&&d.details.height;if(h>200&&h<1600)$('#insta iframe').style.height=h+'px'}catch{}})}
 /* ---------- 問い合わせ ---------- */
-{const TO='information@sakuragaoka.ac.jp',fm=$('#form'),dn=$('#done'),msg=$('p',dn);let full='';
+{const TO='nakano@staff.sakuragaoka.ac.jp',fm=$('#form'),dn=$('#done'),msg=$('p',dn);let full='';
 fm.addEventListener('submit',e=>{e.preventDefault();const d=Object.fromEntries(new FormData(fm)),sub=`【硬式野球部】${d.kind}（${d.name}）`,body=`桜丘高校硬式野球部 ご担当者様\n\nご用件：${d.kind}\nお立場：${d.who}\nお名前：${d.name}\n${d.day?`見学の希望日：${d.day}\n`:''}\n${d.text}\n`;
  full=`宛先：${TO}\n件名：${sub}\n\n${body}`;$('pre',dn).textContent=full;$('.mail',dn).href=`mailto:${TO}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body.replace(/\n/g,'\r\n'))}`;fm.hidden=true;fm.style.display='none';dn.hidden=false;dn.focus({preventScroll:true})});
 dn.addEventListener('click',async e=>{const a=e.target.dataset?.a;if(a==='back'){dn.hidden=true;fm.hidden=false;fm.style.display=''}if(a==='copy'){try{await navigator.clipboard.writeText(full);msg.textContent='コピーしました。メールに貼り付けてお送りください。'}catch{const r=document.createRange();r.selectNodeContents($('pre',dn));getSelection().removeAllRanges();getSelection().addRange(r);msg.textContent='文面を選択しました。長押し、または Ctrl+C（Macは⌘+C）でコピーしてください。'}}})}
