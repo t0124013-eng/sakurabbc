@@ -215,12 +215,12 @@ header.open nav{display:flex}header nav a{font-size:18px;font-weight:500;line-he
 #visit .sub{background:#fff;color:var(--ink)}
 #visit .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}#visit .note{font-size:14px;color:var(--sub);margin-top:14px}#err{color:var(--key);margin-top:14px;font-size:15px;font-weight:500}#err[hidden]{display:none}#err a{color:inherit;overflow-wrap:anywhere}#visit button:disabled{opacity:.55;cursor:wait}
 #done[hidden]{display:none}#done h3{font-size:22px}#done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.8 "IBM Plex Sans JP",sans-serif;background:#f2f3f6;padding:20px;margin:18px 0}#done .row{display:flex;flex-wrap:wrap;gap:12px}#done p{margin-top:16px;color:var(--sub);font-size:15px}
-footer{display:flex;flex-wrap:wrap;gap:6px 32px;color:var(--sub);font-size:14px;margin-top:110px;border-top:1px solid var(--line);padding-top:28px}footer a{line-height:44px}footer{align-items:center}
-@media(max-width:820px){#visit{padding-top:84px}#visit .g{grid-template-columns:1fr}#visit form{grid-template-columns:1fr}footer{margin-top:72px}}
+footer{display:flex;flex-wrap:wrap;gap:6px 32px;color:var(--sub);font-size:14px;margin-top:110px;border-top:1px solid var(--line);padding-top:28px}footer a{line-height:44px}footer .official{margin-left:auto;color:var(--ink);font-weight:500;text-underline-offset:5px}footer .official:hover{color:var(--key)}footer{align-items:center}
+@media(max-width:820px){#visit{padding-top:84px}#visit .g{grid-template-columns:1fr}#visit form{grid-template-columns:1fr}footer{margin-top:72px}footer .official{margin-left:0}}
 </style>
 <section id="visit"><div class="wrap"><div class="g">
 <div><h2><span class="br">まずは、</span><span class="br">見に来てください。</span></h2><p class="s">どんな小さな質問でも構いません。少しでも興味があれば、気軽にご連絡ください。</p>
-<dl><dt>メール</dt><dd><a href="mailto:nakano@staff.sakuragaoka.ac.jp" target="_top">nakano@staff.sakuragaoka.ac.jp</a></dd><dt>電話</dt><dd><a href="tel:0339106161" target="_top">03-3910-6161</a></dd></dl></div>
+</div>
 <div><form id="form">
 <label>ご用件<select name="kind"><option>練習の見学</option><option>入部・進学の相談</option><option>練習試合の申し込み</option><option>データ・ICT活用について</option><option>その他</option></select></label>
 <label>お立場<select name="who"><option>中学生</option><option>保護者</option><option>学校・チーム関係者</option><option>その他</option></select></label>
@@ -232,7 +232,7 @@ footer{display:flex;flex-wrap:wrap;gap:6px 32px;color:var(--sub);font-size:14px;
 <label class="w">お問い合わせ内容<textarea name="text" required></textarea></label>
 <div class="w"><button type="submit">送信する</button><p class="note">送信すると、硬式野球部の担当者にメールで届きます。返信は、ご入力のメールアドレスにお送りします。</p><p id="err" role="alert" hidden></p></div></form>
 <div id="done" hidden tabindex="-1"><h3>送信しました</h3><p>お問い合わせありがとうございます。担当者から、ご入力のメールアドレスにご連絡します。</p><pre></pre><div class="row"><button type="button" class="sub" data-a="back">別のお問い合わせをする</button></div></div></div>
-</div><footer><span>桜丘高等学校 硬式野球部</span><span>東京都北区滝野川1-51-12</span><a href="#insta">Instagram</a><a href="https://sakuragaoka.ac.jp/" target="_top">桜丘中学・高等学校</a></footer></div></section>
+</div><footer><span>桜丘高等学校 硬式野球部</span><span>東京都北区滝野川1-51-12</span><a href="#insta">Instagram</a><a class="official" href="https://sakuragaoka.ac.jp/" target="_top">桜丘中学・高等学校 公式サイト</a></footer></div></section>
 
 <script>
 /* =====================================================
